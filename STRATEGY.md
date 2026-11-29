@@ -4160,6 +4160,16 @@ Lawrence (QB-WR2); accepted because the cushion is ~+20 and it is the cheaper ar
 
 **Board: 39.1 banked + ~102.2 to play = ~141.3.** No Burrow unless 12:55 reads G < -10.
 
+### Sunday morning: 42.5 against 43.0, G = -0.5; no changes
+
+- Post-Friday line **43.0** (post-Thursday 39.1; DEN @ PIT added +3.9). Our 42.5 = D. Smith
+  43.0 final, Loveland -0.5.
+- No Sunday-morning news on any of the seven; Meyers, Likely and Diggs all off the final
+  report. Diggs still has no item confirming his return, so read WAS's inactives at ~2:55.
+- Remaining: Lawrence 21.9, McCarthy 16.7, Skattebo 16.4, Judkins 13.5, Meyers 13.3, Diggs
+  12.7, NE DST 7.7 = **~102 → ~144**. The cut team at 43 has ~6 slots left at ~12.5 → **~118-123**.
+  **Margin ~+20.** G = -0.5 is far from the -10 Burrow trigger: **no 12:55 move**.
+
 ### Checks before committing anyone
 
 1. Wednesday-Friday reports: **Loveland** (Thursday 1:00 lock), **Evans** (Achilles, snap
