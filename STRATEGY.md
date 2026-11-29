@@ -4174,6 +4174,19 @@ Lawrence (QB-WR2); accepted because the cushion is ~+20 and it is the cheaper ar
 still shown the Friday lineup (Diggs at WR, Boston at FLEX) on Sunday morning; the week 11 lesson
 (check the lineup in the app, not only the players) caught it again.
 
+### Sunday late 1:00 (Q4 ~8:00): 88.9 against 79.5, G = +9.4
+
+Lawrence 15.28 (Q4 7:28, JAX 34-20), McCarthy 12.34, Meyers 12.0 (6-7-60), Skattebo 6.8
+(12-48, Q4 8:29), plus D. Smith 43.0 and Loveland -0.5. **Diggs shows no inactive tag in the app**
+after WAS's inactives posted: active, FLEX stays.
+
+Left: NE DST 8.7, Diggs 12.6, Judkins 12.8 (app) + ~3 to finish the 1:00 games = **~38 → ~127**.
+
+The usual late-1:00 → final rise (+44.5 to +65) does not apply this week: the field spent ~3 slots
+Wednesday-Friday, so a team on the line now has only ~2-3 slots left after 1:00. At ~12 each,
+**+25 to +40 → final ~105-120.** Margin on the means **~+7 to +22**. No reinforcement needed, and
+the only late swap (Judkins → Jeanty, +1) is not worth an RB16. **No moves.**
+
 ### Checks before committing anyone
 
 1. Wednesday-Friday reports: **Loveland** (Thursday 1:00 lock), **Evans** (Achilles, snap
