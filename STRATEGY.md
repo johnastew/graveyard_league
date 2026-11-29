@@ -4170,6 +4170,10 @@ Lawrence (QB-WR2); accepted because the cushion is ~+20 and it is the cheaper ar
   12.7, NE DST 7.7 = **~102 → ~144**. The cut team at 43 has ~6 slots left at ~12.5 → **~118-123**.
   **Margin ~+20.** G = -0.5 is far from the -10 Burrow trigger: **no 12:55 move**.
 
+**Confirmed in the app before 1:00 (owner):** WR Meyers, FLEX Diggs, Boston out. The app had
+still shown the Friday lineup (Diggs at WR, Boston at FLEX) on Sunday morning; the week 11 lesson
+(check the lineup in the app, not only the players) caught it again.
+
 ### Checks before committing anyone
 
 1. Wednesday-Friday reports: **Loveland** (Thursday 1:00 lock), **Evans** (Achilles, snap
