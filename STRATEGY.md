@@ -4215,6 +4215,24 @@ the field, CAR @ TB still offers Hubbard, McMillan, Young, Irving, Mayfield, Egb
 **Read: an underdog on the line alone.** The real test is the hand count: how many teams between
 the line and us still hold a Monday player.
 
+**Rank test with the hand count (owner, pre-MNF): rank 82 of 133, cut after 94.** To be cut,
+13 teams below us must finish above 124.04. Owner's sample: ~4 of 10 teams between us and the line
+still hold a Monday player; ~5 of 10 just below the line do.
+
+| Group | Teams | Holding MNF | Need | P(pass us) | Expected passers |
+| --- | --- | --- | --- | --- | --- |
+| Between us and the line (83-94) | 12 | ~5 | 0-7 | ~0.75 | ~3.7 |
+| Just below (95-104) | 10 | ~5 | ~7-13 | ~0.5 | ~2.5 |
+| Middle (105-115) | 11 | ~5.5 | ~13-20 | ~0.25 | ~1.4 |
+| Deep (116-133) | 18 | ~9 | 20+ | ~0.08 | ~0.7 |
+| **Total** | | | | | **~8.3 of the 13 needed** |
+
+Independent outcomes would make that ~95% safe. They are not independent: every Monday player
+comes from one game. In a CAR @ TB shootout the pass rates rise to ~0.9 / 0.8 / 0.5 / 0.2 and the
+expected count reaches ~12-13, a coin flip. **Read: ~80-85% to survive**, and almost all the risk
+is a high-scoring Monday night. The rank test with a hand count reads very differently from the
+line alone (an underdog). Week 3's lesson again: count live slots around the line.
+
 ### Checks before committing anyone
 
 1. Wednesday-Friday reports: **Loveland** (Thursday 1:00 lock), **Evans** (Achilles, snap
