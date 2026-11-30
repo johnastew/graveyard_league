@@ -4201,6 +4201,20 @@ under the 1.32 punt bar (103.36 × 1.32 = 136). **Judkins plays; no other move.*
 Thanksgiving-week checkpoint series for the log: post-Thu 39.1, post-Fri 43.0, late-1:00 79.5,
 post-4pm 103.36.
 
+### Post-SNF: 124.04 against 116.96, G = +7.08, all nine played
+
+Judkins 8.6 (12-42, 2-2-24) in a 16-13 game. **SNF moved the line +13.6** (103.36 → 116.96),
+the top of the +8 to +15 range set for SNF *and* MNF combined. **The Sunday-evening estimate
+was wrong**: it assumed the field had ~2-3 slots left after the 1:00 games because it spent ~3
+on Thanksgiving. The field held late slots anyway.
+
+Nothing is left to decide: every slot has played. Survival now rests on the MNF move (CAR @ TB)
+staying under **+7.08**. Every logged Monday move has been larger: 9.6, 12.2, 17.9, 22.3, 18.9,
+22.6, 13.9, 8.8, 7.6 (smallest, week 10). And the MNF pool is thin only by *our* burn list: for
+the field, CAR @ TB still offers Hubbard, McMillan, Young, Irving, Mayfield, Egbuka and both DSTs.
+**Read: an underdog on the line alone.** The real test is the hand count: how many teams between
+the line and us still hold a Monday player.
+
 ### Checks before committing anyone
 
 1. Wednesday-Friday reports: **Loveland** (Thursday 1:00 lock), **Evans** (Achilles, snap
