@@ -4187,6 +4187,20 @@ Wednesday-Friday, so a team on the line now has only ~2-3 slots left after 1:00.
 **+25 to +40 → final ~105-120.** Margin on the means **~+7 to +22**. No reinforcement needed, and
 the only late swap (Judkins → Jeanty, +1) is not worth an RB16. **No moves.**
 
+### Post-4pm, pre-SNF: 115.44 against 103.36, G = +12.1
+
+Finals: Lawrence 16.42 (25-31-258-1, JAX 37-20), McCarthy 12.62, Skattebo 7.3, Meyers 12.0,
+Diggs 13.6 (7-7-66), NE DST 11 (35-10 at LAC), D. Smith 43.0, Loveland -0.5. Judkins (SNF, 12.9)
+is the only slot left.
+
+Remaining field scoring is SNF (LV @ CLE: Jeanty, Bowers, Fannin, Judkins, Mendoza) and a thin
+MNF (Irving, Mayfield). Expected move **+8 to +15 → final ~111-118.** Ours with Judkins: **~128**,
+margin ~+10 to +17. Punting Judkins would leave 115.44 against ~111-118: a coin flip, and far
+under the 1.32 punt bar (103.36 × 1.32 = 136). **Judkins plays; no other move.**
+
+Thanksgiving-week checkpoint series for the log: post-Thu 39.1, post-Fri 43.0, late-1:00 79.5,
+post-4pm 103.36.
+
 ### Checks before committing anyone
 
 1. Wednesday-Friday reports: **Loveland** (Thursday 1:00 lock), **Evans** (Achilles, snap
