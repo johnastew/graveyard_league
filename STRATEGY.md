@@ -300,6 +300,10 @@ Track this every week. It is the only way to calibrate how many slots can be pun
 | 6 | 30.9 | 56.58 | 74.44 | **93.30** | 113.88 | +20.58 (survived) |
 | 7 | 37.1 | 71.24 | 78.2 | **100.80** | 120.62 | +19.82 (survived) |
 | 8 | 48.96 | 77.40 | 95.20 | **109.14** | 118.58 | +9.44 (survived) |
+| 9 | 44.6 (late) | 74.5 | 80.32 | **89.10** | 95.50 | +6.40 (survived) |
+| 10 | 57.5 (late) | - | 106.92 | **114.54** | 118.28 | +3.74 (survived) |
+| 11 | 63.36 (late) | 89.52 | - | **113.04** | 115.32 | +2.28 (survived) |
+| 12 | 79.5 (late) | 103.36 | 116.96 | **125.74** | 124.04 | **-1.70 (eliminated)** |
 | 9 | 44.6 (Q4) | 74.5 | 80.32 | **89.10** | 95.50 | +6.40 (survived) |
 | 10 | 57.5 (late) | - | 106.92 | **114.54** | 118.28 | +3.74 (survived) |
 | 11 | 63.36 (Q4) | 89.52 (4:25 Q4) | 93.6 (4:25 final) | **113.04** | 115.32 | +2.28 (survived) |
@@ -4242,6 +4246,69 @@ line alone (an underdog). Week 3's lesson again: count live slots around the lin
    `./gy m 12 --refresh` Saturday.
 3. Every lever name against `./gy l` before it goes on a list.
 
+## Week 12 result (2026) — eliminated
+
+**Cut by 1.70.** Scored **124.04** against a final line of **125.74**, the season high. 108 burned.
+Thanksgiving week, 29.3% cut (39 of 133).
+
+| Slot | Player | Pts | Proj (FP, Sat) | Window |
+| --- | --- | --- | --- | --- |
+| WR | DeVonta Smith (PHI) | **43.0** | 15.1 | Thu 4:30 |
+| QB | Trevor Lawrence (JAC) | 16.42 | 21.9 | 1:00 |
+| FLEX | Stefon Diggs (WAS) | 13.6 | 12.7 | 4:25 |
+| SFLX | J.J. McCarthy (NYG) | 12.62 | 16.7 | 1:00 |
+| WR | Jakobi Meyers (JAC) | 12.0 | 13.3 | 1:00 |
+| DST | New England | 11.0 | 7.7 | 4:05 |
+| RB | Quinshon Judkins (CLE) | 8.6 | 13.5 | SNF |
+| RB | Cam Skattebo (NYG) | 7.3 | 16.4 | 1:00 |
+| TE | Colston Loveland (CHI) | **-0.5** | 11.9 | Thu 1:00 (carted off, knee) |
+
+Line by checkpoint: post-Thu 39.1, post-Fri 43.0, late-1:00 79.5, post-4pm 103.36, post-SNF
+116.96, **final 125.74**. Rise from post-4pm: **+22.38** (SNF +13.6, MNF +8.78).
+
+### Every path that would have survived (needed +1.71)
+
+| Alternative | Actual | Ours | Gain | When it was decided |
+| --- | --- | --- | --- | --- |
+| TE Fannin, not Loveland | 10.9 | -0.5 | **+11.4** | Tuesday (my flip, on the matchup tiebreak) |
+| RB Irving for Judkins at MNF | 29.7 | 8.6 | **+21.1** | Sunday ~8:15 (I advised against) |
+| RB Jeanty for Judkins at SNF | 13.8 | 8.6 | +5.2 | Sunday ~8:15 (dismissed: +1 projected, RB16) |
+| SFLX Burrow for McCarthy | 19.1 | 12.62 | +6.5 | Sunday 12:55 (rule G < -10 not met) |
+| SFLX Mayfield for McCarthy | 16.9 | 12.62 | +4.3 | Tuesday (rejected for -2.1 projected) |
+
+Decisions that were right: Evans → Boston → Diggs/Meyers (Evans scored 5.9), Judkins over Hall
+(2.3), NE DST (11), Lawrence over McCarthy-plus-Mayfield.
+
+### What actually decided it
+
+1. **The Sunday-evening line estimate was wrong, and it was the error that cost the season.** At
+   the pre-SNF read (115.44 against 103.36, G = +12.1) the estimate for SNF + MNF was **+8 to +15**,
+   on a new theory: the field spent ~3 slots on Thanksgiving, so it had few left at night. The
+   logged history said otherwise: post-4pm → final had run +29.6 to +36.7 (weeks 5-8), +14.6 (week
+   9), +19.4 (week 11). It came in at **+22.38**. On the logged range, Judkins (12.9) left a
+   margin of about -10 to +12: a coin flip, not "favored". At that read, **Irving for Judkins**
+   (+6 projected, and +21 actual) clears the week 11 bar (a top-10 ROS piece when it moves
+   survival by ~15 points). The doctrine's oldest rule was "do not forecast the line, read it";
+   the substitute (the logged rises) existed, and an untested argument overrode it.
+2. **Loveland over Fannin cost 11.4 points.** The Tuesday flip was a dead heat on projection
+   (12.27 / 12.28) decided by the matchup tiebreak, and it gave up the SNF window on the argument
+   that the window was worth little that week. Loveland's knee injury was bad luck, but the earliest
+   lock of the week was also the one slot with no recovery (week 4's Mariota lesson: the ladder
+   cannot protect the earliest window). **In a dead heat, the later window should have been the
+   tiebreaker.** It is free insurance against injuries, scratches and in-week news.
+3. **The rank test read ~80-85% and lost.** The hand count was sound; the MNF game was the high
+   case (Irving 29.7, Mayfield 323 yards). Correlated Monday outcomes are the tail the model named.
+
+### Things to carry forward (for a future season)
+
+- **Size the remaining rise from the log, never from a story about this week's field.** If a week
+  looks structurally different (holidays, byes), widen the range; do not shift it down.
+- **Dead heats go to the later window.** A matchup tiebreak only decides between players in the
+  same window.
+- **On holiday weeks the final line runs high.** Hot Thursday games raise the whole field: 125.74
+  was the season high, against a plan of ~118.
+- Final inventory and the burned list are in `data/used_players.json` (108).
+
 ## Source notes
 
 - **Start/sit columns are worth more than sleeper columns here.** Start/sit pieces
@@ -4366,6 +4433,12 @@ slots still held assets worth preserving.
   is only informative when the market has rated the player at *both* ends. For an
   unranked-ROS player it is mechanical — all that survives is "costs nothing later,"
   which makes him free, not good. Judge such a player on projection and floor.
+- **"The field spent its slots on Thanksgiving, so the night games barely move the line."**
+  (Week 12.) Estimated +8 to +15 for SNF + MNF against a logged range of +15 to +37; it was
+  +22.38, and the season ended by 1.70. A new theory about the field is not a substitute for the
+  checkpoint log.
+- **Broke a projection dead heat with the matchup tiebreak across windows.** (Week 12, Loveland
+  Thursday over Fannin SNF.) The later window is the better tiebreaker; it is free insurance.
 - **Applied the QB floor argument to a rookie.** The 5-8 floor came from veterans
   (Winston 6.12) whose *role* was certain. It says nothing about quality. The backup-QB
   tactic worked with Mariota, Bagent and Keenum because each was a known quantity; a
