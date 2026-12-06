@@ -44,7 +44,7 @@ over from an earlier week.
 - **Every player you start is locked out for the rest of the season.**
 - Weekly elimination. Lowest scorers are cut. No consolation bracket.
 - Superflex. Starting slots: QB / SFLX / RB / RB / WR / WR / FLEX / TE / DST. **No kicker.**
-- 752 entrants at the start of the 2026 season.
+- **1,053 entrants** at the start of the 2026 season (confirmed by the owner; an earlier note said 752).
 
 ## The rule that applies to every slot: high delta, low residual
 
@@ -4308,6 +4308,8 @@ Decisions that were right: Evans → Boston → Diggs/Meyers (Evans scored 5.9),
 - **On holiday weeks the final line runs high.** Hot Thursday games raise the whole field: 125.74
   was the season high, against a plan of ~118.
 - Final inventory and the burned list are in `data/used_players.json` (108).
+- **Final placing: 97th of 1,053 (top 9.2%).** Reward tier "3rd - Top 10%": **+2,350 Ranked Rating
+  and 2 tokens.**
 
 ## Source notes
 
